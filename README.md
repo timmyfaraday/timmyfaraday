@@ -3,7 +3,7 @@
 I work on mathematical optimisation for power systems, from Brussels, Belgium.
 
 - *Senior Expert and Team Lead* at [Elia](https://www.elia.be/en/), the Belgian transmission system operator, where my team works on cost-benefit analyses of grid development projects, flow-based domains and market studies.
-- *Voluntary Researcher* at [KU Leuven](https://www.kuleuven.be/english/), where I work on harmonic hosting capacity, optimisation under uncertainty and the availability of low-voltage direct current systems.
+- *Voluntary Researcher* at [KU Leuven](https://www.kuleuven.be/english/), where I work on harmonic hosting capacity, optimisation under uncertainty, and the reliability of energy systems, from offshore wind farms to low-voltage direct current systems.
 
 ## What you will find here
 
