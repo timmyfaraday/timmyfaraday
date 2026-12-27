@@ -13,7 +13,7 @@ Mostly Julia packages that accompany my research.
 | :--- | :--- |
 | [HarmonicPowerModels.jl](https://github.com/timmyfaraday/HarmonicPowerModels.jl) | Harmonic (optimal) power flow and harmonic hosting capacity |
 | [TaylorFourierTransform.jl](https://github.com/timmyfaraday/TaylorFourierTransform.jl) | Taylor-Fourier transform, i.e., decomposing aperiodic signals into dynamic phasors |
-| [MultiStateSystems.jl](https://github.com/timmyfaraday/MultiStateSystems.jl) | Multi-state system models for reliability engineering |
+| [MultiStateSystems.jl](https://github.com/timmyfaraday/MultiStateSystems.jl) | Availability and reliability of multi-state systems, e.g., offshore wind farms and low-voltage direct current systems, through (semi-)Markov processes and the universal generating operator |
 
 I also co-author two packages hosted by the Electa research group at KU Leuven:
 
